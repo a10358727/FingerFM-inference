@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+weights/
+*.pt
+*.safetensors
+*.png
+!examples/print_a.png
+!examples/print_b.png
